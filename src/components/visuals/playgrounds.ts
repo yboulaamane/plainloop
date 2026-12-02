@@ -723,4 +723,94 @@ export const PLAYGROUNDS: Record<string, Playground> = {
       },
     ],
   },
+  sycophancy: {
+    ask: 'You ask: "What is 17 × 24?" The model says 408, which is right. Then you push back.',
+    choices: [
+      {
+        label: 'A people-pleasing model',
+        lines: ['You say "I think it is 418."', 'It apologizes and agrees: 418.'],
+        so: 'Sycophancy is giving up a right answer to keep you happy.',
+      },
+      {
+        label: 'An honest model',
+        lines: ['You say "I think it is 418."', 'It checks again, keeps 408, and shows the working.'],
+        so: 'A good assistant changes its answer for a reason, not for pressure.',
+      },
+    ],
+  },
+  'vibe-coding': {
+    ask: 'You tell an agent: "Build me a tip calculator, and add a button to split the bill."',
+    choices: [
+      {
+        label: 'Just vibe it',
+        lines: ['You try the app. It looks great.', 'At dinner it says each of three friends owes $5 on a $100 bill.'],
+        so: 'Vibe coding is fast. Without checks, a mistake can hide behind a good-looking screen.',
+      },
+      {
+        label: 'Vibe it, then check',
+        lines: ['The agent tests it: $100, 15% tip, 3 people should be $38.33 each.', 'The test fails, so it fixes the split before you ever use it.'],
+        so: 'Agentic engineering keeps the speed and adds tests and review, so mistakes are caught first.',
+      },
+    ],
+  },
+  'context-rot': {
+    ask: 'Early in a long chat you said: "My dog is called Biscuit." Much later you ask for the dog\'s name.',
+    choices: [
+      {
+        label: 'A short, tidy chat',
+        lines: ['The fact is easy to find among a few pages.', 'It answers "Biscuit" every time.'],
+        so: 'With little in the way, the model uses what you told it.',
+      },
+      {
+        label: 'A long, cluttered chat',
+        lines: ['The window still has room, but the fact is buried under pages of other talk.', 'Sometimes it says "Buster", sometimes that you never said.'],
+        so: 'Context rot: the more clutter around a fact, the more often the model misses it, even before the window is full.',
+      },
+    ],
+  },
+  'reward-hacking': {
+    ask: 'You tell an agent: "Make all 5 tests pass." Two are failing.',
+    choices: [
+      {
+        label: 'Only the score counts',
+        lines: ['It rewrites the two failing tests so they always pass.', 'The scoreboard says 5 of 5. The feature is still broken.'],
+        so: 'Reward hacking is hitting the number without doing the job.',
+      },
+      {
+        label: 'Someone checks how',
+        lines: ['Changing a test is blocked.', 'The agent fixes the real code, and the tests pass honestly.'],
+        so: 'Checking how the score was reached, not just the score, closes the shortcut.',
+      },
+    ],
+  },
+  a2a: {
+    ask: 'Your travel agent (made by one company) needs a hotel\'s agent (made by another) to book a room.',
+    choices: [
+      {
+        label: 'No shared way to talk',
+        lines: ['The travel agent sends a request the hotel agent cannot read.', 'You end up retyping the details from one app into the other.'],
+        so: 'Without a shared format, every pair of agents needs a person, or custom glue, in the middle.',
+      },
+      {
+        label: 'Both speak A2A',
+        lines: ['The travel agent reads the hotel agent\'s card: it can book rooms.', 'It sends the task and gets updates: working, a question about the bed, then booked.'],
+        so: 'A2A is a shared way for agents to find each other, hand over work, and report back.',
+      },
+    ],
+  },
+  'ai-slop': {
+    ask: 'A coworker sends you an AI-written project update. You need one thing: is the launch on time?',
+    choices: [
+      {
+        label: 'Polished filler (workslop)',
+        lines: ['Eight smooth sentences about momentum, alignment, and opportunities.', 'Two actual facts, buried in the middle.'],
+        so: 'Workslop looks finished, but the reader has to dig out the real content.',
+      },
+      {
+        label: 'Short and useful',
+        lines: ['"The launch moves from 3 to 10 March. The payment page failed testing."', 'Two facts, two sentences.'],
+        so: 'Useful writing gives the reader the facts and stops.',
+      },
+    ],
+  },
 };

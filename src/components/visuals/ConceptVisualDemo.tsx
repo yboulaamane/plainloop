@@ -11,6 +11,7 @@ import {
 import {
   Chopper, Copies, Guess, Lookup, Move, Rank, Recorder, Request, Router, Shelves,
 } from './machines/oneoffs2';
+import { A2A, Hack, Pushback, Rot, Slop, Vibe } from './machines/newterms';
 
 interface Props {
   type: VisualDemoType;
@@ -53,6 +54,12 @@ const MACHINES: { [K in ToySpec['kind']]: React.FC<MachineProps<Extract<ToySpec,
   copies: Copies,
   recorder: Recorder,
   move: Move,
+  pushback: Pushback,
+  vibe: Vibe,
+  rot: Rot,
+  hack: Hack,
+  a2a: A2A,
+  slop: Slop,
 };
 
 export const ConceptVisualDemo: React.FC<Props> = ({ conceptId, conceptTitle }) => {

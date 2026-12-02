@@ -63,7 +63,8 @@ export const BubbleUniverse: React.FC<Props> = ({
 
     const width = container.clientWidth || 1200;
     const height = container.clientHeight || 760;
-    const baseR = width < 560 ? 40 : 52;
+    // Shrink the circles a little as lessons are added, so the map never packs edge to edge.
+    const baseR = width < 560 ? 40 : concepts.length > 48 ? 47 : 52;
 
     const clusterCenters: Record<string, { x: number; y: number }> = {
       'start-here': { x: width * 0.22, y: height * 0.28 },
@@ -316,7 +317,7 @@ export const BubbleUniverse: React.FC<Props> = ({
       <div className="grid items-stretch gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div
           ref={containerRef}
-          className="sheet grid-paper relative h-[1280px] overflow-hidden sm:h-[720px] lg:h-[760px]"
+          className="sheet grid-paper relative h-[1280px] overflow-hidden sm:h-[760px] lg:h-[820px]"
         >
           <canvas
             ref={canvasRef}

@@ -287,7 +287,8 @@ export type ToySpec =
   | Solo<'flow'> | Solo<'screen'> | Solo<'fence'> | Solo<'cache'> | Solo<'trainonce'>
   | Solo<'sorter'> | Solo<'finetune'> | Solo<'distill'> | Solo<'synth'> | Solo<'rank'>
   | Solo<'chopper'> | Solo<'guess'> | Solo<'lookup'> | Solo<'shelves'> | Solo<'request'>
-  | Solo<'router'> | Solo<'copies'> | Solo<'recorder'> | Solo<'move'>;
+  | Solo<'router'> | Solo<'copies'> | Solo<'recorder'> | Solo<'move'>
+  | Solo<'pushback'> | Solo<'vibe'> | Solo<'rot'> | Solo<'hack'> | Solo<'a2a'> | Solo<'slop'>;
 
 const NOTES: MapPoint[] = [
   { text: 'the login is broken', x: 0.2, y: 0.24 },
@@ -1164,4 +1165,13 @@ export const TOYS: Record<string, ToySpec> = {
   'cost-optimization': { kind: 'sorter' },
   inference: { kind: 'trainonce' },
   'prompt-caching': { kind: 'cache' },
+
+  /* ----- Added December 2026 ----- */
+
+  sycophancy: { kind: 'pushback' },
+  'vibe-coding': { kind: 'vibe' },
+  'context-rot': { kind: 'rot' },
+  'reward-hacking': { kind: 'hack' },
+  a2a: { kind: 'a2a' },
+  'ai-slop': { kind: 'slop' },
 };
