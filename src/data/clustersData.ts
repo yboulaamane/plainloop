@@ -103,7 +103,8 @@ export const LEARNING_PATHS: LearningPath[] = [
       'temperature', 'system-prompt', 'reasoning-models', 'multimodal', 'parameters',
       'embeddings', 'inference', 'lora', 'quantization', 'rlhf', 'open-weights',
       'subagents', 'prompt-injection', 'computer-use', 'structured-output',
-      'human-in-the-loop', 'prompt-caching', 'sandbox'
+      'human-in-the-loop', 'prompt-caching', 'sandbox',
+      'sycophancy', 'vibe-coding', 'context-rot', 'reward-hacking', 'a2a', 'ai-slop'
     ],
   },
   {
@@ -111,20 +112,20 @@ export const LEARNING_PATHS: LearningPath[] = [
     title: 'Chatbots',
     description: 'For people who talk to ChatGPT, Claude, or Gemini and want to know what is going on.',
     icon: 'MessageSquare',
-    conceptIds: ['models', 'prompts-tokens', 'context-window', 'hallucinations', 'rag-2', 'memory-layers', 'guardrails', 'prompt-optimization', 'ai-apis', 'temperature', 'system-prompt', 'reasoning-models', 'multimodal', 'parameters'],
+    conceptIds: ['models', 'prompts-tokens', 'context-window', 'hallucinations', 'rag-2', 'memory-layers', 'guardrails', 'prompt-optimization', 'ai-apis', 'temperature', 'system-prompt', 'reasoning-models', 'multimodal', 'parameters', 'sycophancy', 'context-rot', 'ai-slop'],
   },
   {
     id: 'coding-assistants',
     title: 'Coding Assistants',
     description: 'What tools like Cursor and Claude Code are doing when they write code for you.',
     icon: 'Code',
-    conceptIds: ['context-engineering', 'skills', 'tool-use', 'function-calling', 'mcp', 'harness', 'ai-apis', 'observability', 'system-prompt', 'structured-output', 'computer-use', 'sandbox', 'prompt-caching'],
+    conceptIds: ['context-engineering', 'skills', 'tool-use', 'function-calling', 'mcp', 'harness', 'ai-apis', 'observability', 'system-prompt', 'structured-output', 'computer-use', 'sandbox', 'prompt-caching', 'vibe-coding', 'context-rot', 'reward-hacking'],
   },
   {
     id: 'agents',
     title: 'Agents',
     description: 'What it means when an AI keeps working by itself: loops, harnesses, swarms.',
     icon: 'Bot',
-    conceptIds: ['agentic-ai', 'harness', 'loop-engineering', 'graph-engineering', 'mcp', 'stateless-mcp', 'multi-agent-systems', 'swarms', 'subagents', 'computer-use', 'human-in-the-loop', 'sandbox'],
+    conceptIds: ['agentic-ai', 'harness', 'loop-engineering', 'graph-engineering', 'mcp', 'stateless-mcp', 'multi-agent-systems', 'swarms', 'subagents', 'computer-use', 'human-in-the-loop', 'sandbox', 'reward-hacking', 'a2a', 'vibe-coding'],
   },
 ];

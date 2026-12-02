@@ -2,7 +2,7 @@
 
 AI in plain terms. **Live at [plainloop.vercel.app](https://plainloop.vercel.app/)**
 
-A beginner's guide to AI jargon: 47 terms like harness, swarm, and MCP. Each lesson has plain words, an everyday comparison, a small interactive demo, where you will meet it, and one check.
+A beginner's guide to AI jargon: 53 terms like harness, swarm, and MCP. Each lesson has plain words, an everyday comparison, a small interactive demo, where you will meet it, and one check.
 
 ## Run it
 
